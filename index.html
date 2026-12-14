@@ -513,43 +513,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Testimonials -->
       <section id="testimonials" class="bg-light-surface text-light-on-surface py-section-mobile md:py-section-desktop">
         <div class="max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop">
-          <div class="mb-gutter-xl">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-brass-text block mb-gutter-xs">HOMEOWNER STORIES</span>
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Trusted Across Borders</h2>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-brass-text block mb-gutter-xs">HOMEOWNER STORIES</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">What Our Customers Say About Us</h2>
+            </div>
+            <a href="testimonials.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-brand-crimson transition-colors font-label text-label-lg">All testimonials<span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
           </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
-            <!-- COMPONENT: card-elevated -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-card border border-light-outline rounded p-gutter-xl flex flex-col gap-gutter-md h-full">
-              <header>
-                <span class="font-label text-label-sm uppercase text-accent-brass-text block mb-1" data-design-text-token="label-sm">NRI Homeowner · Dubai, UAE</span>
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface-card">Seamless Handover from Abroad</h3>
-              </header>
-              <div>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted">
-                  “Every milestone was documented with K-RERA transparency and monthly site videos. Our family villa in Ottapalam was handed over ahead of schedule with zero surprises.”
-                </p>
-              </div>
-              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface mt-auto pt-gutter-sm border-t border-light-outline text-balance">
-                Dr. Arvind &amp; Meera Nair · Victoria Nalukettu Villas
-              </p>
-            </article>
-
-            <article data-component-id="card-elevated-2" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-card border border-light-outline rounded p-gutter-xl flex flex-col gap-gutter-md h-full">
-              <header>
-                <span class="font-label text-label-sm uppercase text-accent-brass-text block mb-1" data-design-text-token="label-sm">Homeowner · Kakkanad, Kochi</span>
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface-card">Craftsmanship That Ages Gracefully</h3>
-              </header>
-              <div>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted">
-                  “The cross-ventilation, teakwood joinery, and quiet courtyard layout feel genuinely rooted in Kerala—yet the finishing and security match any international residence.”
-                </p>
-              </div>
-              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface mt-auto pt-gutter-sm border-t border-light-outline text-balance">
-                Sanjay &amp; Lakshmi Varma · The Courtyard Manor
-              </p>
-            </article>
-          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch"><article class="bg-light-surface-card border border-light-outline rounded p-gutter-xl flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-3xl text-accent-brass-text" aria-hidden="true">format_quote</span>
+              <p class="font-body text-body-md text-light-on-surface">Victoria Realtors are professional, organized, and provide some of the best spaces for living on a budget. They gave great advice throughout the buying process and constantly kept us updated about the progress of our house.</p>
+              <p class="font-headline text-headline-md text-light-on-surface-card mt-auto pt-gutter-sm border-t border-light-outline">Mr and Mrs Rajesh</p>
+            </article><article class="bg-light-surface-card border border-light-outline rounded p-gutter-xl flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-3xl text-accent-brass-text" aria-hidden="true">format_quote</span>
+              <p class="font-body text-body-md text-light-on-surface">I am extremely happy with the investment I have made with Victoria Realtors. They guided me throughout and made the entire journey to own my house a pleasant experience. The quality is top notch and the pricing is affordable.</p>
+              <p class="font-headline text-headline-md text-light-on-surface-card mt-auto pt-gutter-sm border-t border-light-outline">Jayalakshmi, Bangalore</p>
+            </article><article class="bg-light-surface-card border border-light-outline rounded p-gutter-xl flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-3xl text-accent-brass-text" aria-hidden="true">format_quote</span>
+              <p class="font-body text-body-md text-light-on-surface">Victoria realtors are one of the excellent developers in Coimbatore. They deliver the flats on time and after sale services are also good. I am really satisfied with their quality of work and fittings.</p>
+              <p class="font-headline text-headline-md text-light-on-surface-card mt-auto pt-gutter-sm border-t border-light-outline">Sivadasan</p>
+            </article></div>
         </div>
       </section>
 

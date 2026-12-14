@@ -145,39 +145,96 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main id="top" class="flex-1">
 
-      <!-- Hero Section (Obsidian Surface + Dusk Architectural Render + Dark Glass Enquiry Card) -->
-      <section class="relative bg-dark-surface text-dark-on-surface overflow-hidden">
-        <div class="absolute inset-0">
-          <img src="images/hero_nalukettu_dusk.jpg" alt="Victoria Realtors contemporary Kerala Nalukettu estate at dusk" class="w-full h-full object-cover">
-          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/40"></div>
-        </div>
-
-        <div class="relative max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-section-mobile md:py-section-desktop">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-
-            <!-- Left Editorial Statement -->
-            <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
-              <!-- COMPONENT: typography-eyebrow -->
-              <span data-component-id="typography-eyebrow" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-brass">HERITAGE &amp; TRUST SINCE 1998 · PALAKKAD &amp; KOCHI</span>
-
-              <!-- COMPONENT: typography-display -->
-              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-xl" class="font-headline text-headline-xl-mobile md:text-headline-xl text-dark-on-surface text-balance">Timeless Kerala Architecture, Crafted for Generations</h1>
-
-              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">K-RERA registered luxury villas and boutique courtyard residences across Ottapalam, Palakkad, and Kochi—designed with Vaastu precision for discerning families and NRI investors.</p>
-
-              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-                <a href="#developments" class="inline-flex items-center justify-center px-gutter-lg py-3 bg-brand-crimson hover:bg-brand-crimson-hover text-on-brand-crimson rounded-sm transition-colors duration-state-change">
-                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Developments</span>
-                </a>
-                <a href="#heritage" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-3 border border-dark-outline bg-dark-surface-glass/80 backdrop-blur-md text-dark-on-surface hover:border-accent-brass rounded-sm transition-colors duration-state-change">
-                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Our Nalukettu Ethos</span>
-                  <span class="material-symbols-outlined text-base text-accent-brass" aria-hidden="true">arrow_forward</span>
-                </a>
+      <!-- Hero Slider: four featured projects -->
+      <section id="hero" class="relative bg-dark-surface text-dark-on-surface overflow-hidden" aria-roledescription="carousel" aria-label="Featured projects">
+        <div class="grid min-h-[520px] md:min-h-[calc(100svh-16.5rem)]">
+          <div class="hero-slide relative col-start-1 row-start-1 transition-opacity duration-[900ms] opacity-100" data-i="0" aria-hidden="false">
+            <div class="absolute inset-0 overflow-hidden">
+              <img src="images/hero/victoria-town-square.jpg" alt="Victoria Town Square" fetchpriority="high" class="hero-img w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/80 to-dark-surface/20"></div>
+              <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-dark-surface/80 to-transparent"></div>
+            </div>
+            <div class="relative max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-full flex items-center py-section-mobile md:py-gutter-xl">
+              <div class="max-w-2xl flex flex-col gap-gutter-lg pb-10">
+                <span class="font-label text-label-sm uppercase text-accent-brass">MATTUMANTHA, PALAKKAD · ONGOING</span>
+                <h1 class="font-headline text-headline-xl-mobile md:text-headline-xl text-dark-on-surface text-balance">Victoria Town Square</h1>
+                <p class="font-body text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">3 BHK villas in a gated community · 2,000–2,550 Sq.Ft. · ₹80.5 – 95.5 Lakhs</p>
+                <span class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-dark-surface/70 text-accent-brass border border-accent-brass"><span class="material-symbols-outlined text-sm" aria-hidden="true">verified_user</span><span class="font-label text-label-md tabular-nums">K-RERA/PRJ/PKD/131/2026</span></span>
+                <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                  <a href="projects/victoria-town-square.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 bg-brand-crimson hover:bg-brand-crimson-hover text-on-brand-crimson rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">View Project</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
+                  <a href="#quick-enquiry" class="inline-flex items-center px-gutter-lg py-3 border border-dark-outline bg-dark-surface-glass/80 backdrop-blur-md text-dark-on-surface hover:border-accent-brass rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">Enquire Now</span></a>
+                </div>
               </div>
             </div>
+          </div>
+          <div class="hero-slide relative col-start-1 row-start-1 transition-opacity duration-[900ms] opacity-0 pointer-events-none" data-i="1" aria-hidden="true">
+            <div class="absolute inset-0 overflow-hidden">
+              <img src="images/hero/victoria-natural-enclave.jpg" alt="Victoria Natural Enclave" loading="lazy" class="hero-img w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/80 to-dark-surface/20"></div>
+              <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-dark-surface/80 to-transparent"></div>
+            </div>
+            <div class="relative max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-full flex items-center py-section-mobile md:py-gutter-xl">
+              <div class="max-w-2xl flex flex-col gap-gutter-lg pb-10">
+                <span class="font-label text-label-sm uppercase text-accent-brass">AKATHETHARA, PALAKKAD · NEW LAUNCH</span>
+                <h2 class="font-headline text-headline-xl-mobile md:text-headline-xl text-dark-on-surface text-balance">Victoria Natural Enclave</h2>
+                <p class="font-body text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">A new gated villa community with a grand entrance, street lights and compound wall.</p>
+                
+                <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                  <a href="projects/victoria-natural-enclave.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 bg-brand-crimson hover:bg-brand-crimson-hover text-on-brand-crimson rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">View Project</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
+                  <a href="#quick-enquiry" class="inline-flex items-center px-gutter-lg py-3 border border-dark-outline bg-dark-surface-glass/80 backdrop-blur-md text-dark-on-surface hover:border-accent-brass rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">Enquire Now</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-slide relative col-start-1 row-start-1 transition-opacity duration-[900ms] opacity-0 pointer-events-none" data-i="2" aria-hidden="true">
+            <div class="absolute inset-0 overflow-hidden">
+              <img src="images/hero/victoria-himam.jpg" alt="Victoria Himam" loading="lazy" class="hero-img w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/80 to-dark-surface/20"></div>
+              <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-dark-surface/80 to-transparent"></div>
+            </div>
+            <div class="relative max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-full flex items-center py-section-mobile md:py-gutter-xl">
+              <div class="max-w-2xl flex flex-col gap-gutter-lg pb-10">
+                <span class="font-label text-label-sm uppercase text-accent-brass">MUNDUR, THRISSUR · ONGOING</span>
+                <h2 class="font-headline text-headline-xl-mobile md:text-headline-xl text-dark-on-surface text-balance">Victoria Himam</h2>
+                <p class="font-body text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">4 & 5 BHK villas · 2,000–4,000 Sq.Ft. · from ₹96.5 Lakhs, with a health club and gated security.</p>
+                <span class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-dark-surface/70 text-accent-brass border border-accent-brass"><span class="material-symbols-outlined text-sm" aria-hidden="true">verified_user</span><span class="font-label text-label-md tabular-nums">K-RERA/PRJ/TSR/221/2023</span></span>
+                <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                  <a href="projects/victoria-himam.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 bg-brand-crimson hover:bg-brand-crimson-hover text-on-brand-crimson rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">View Project</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
+                  <a href="#quick-enquiry" class="inline-flex items-center px-gutter-lg py-3 border border-dark-outline bg-dark-surface-glass/80 backdrop-blur-md text-dark-on-surface hover:border-accent-brass rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">Enquire Now</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-slide relative col-start-1 row-start-1 transition-opacity duration-[900ms] opacity-0 pointer-events-none" data-i="3" aria-hidden="true">
+            <div class="absolute inset-0 overflow-hidden">
+              <img src="images/hero/victoria-sangeetham.jpg" alt="Victoria Sangeetham" loading="lazy" class="hero-img w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/80 to-dark-surface/20"></div>
+              <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-dark-surface/80 to-transparent"></div>
+            </div>
+            <div class="relative max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-full flex items-center py-section-mobile md:py-gutter-xl">
+              <div class="max-w-2xl flex flex-col gap-gutter-lg pb-10">
+                <span class="font-label text-label-sm uppercase text-accent-brass">PALLATHERI, PALAKKAD · ONGOING</span>
+                <h2 class="font-headline text-headline-xl-mobile md:text-headline-xl text-dark-on-surface text-balance">Victoria Sangeetham</h2>
+                <p class="font-body text-body-lg text-dark-on-surface-muted max-w-prose text-pretty">4 & 5 BHK villas · 2,000–2,500 Sq.Ft. · ₹75 – 95 Lakhs, with CCTV entrance and paved roads.</p>
+                <span class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-dark-surface/70 text-accent-brass border border-accent-brass"><span class="material-symbols-outlined text-sm" aria-hidden="true">verified_user</span><span class="font-label text-label-md tabular-nums">K-RERA/PRJ/PKD/006/2023</span></span>
+                <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                  <a href="projects/victoria-sangeetham.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 bg-brand-crimson hover:bg-brand-crimson-hover text-on-brand-crimson rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">View Project</span><span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
+                  <a href="#quick-enquiry" class="inline-flex items-center px-gutter-lg py-3 border border-dark-outline bg-dark-surface-glass/80 backdrop-blur-md text-dark-on-surface hover:border-accent-brass rounded-sm transition-colors duration-state-change"><span class="font-label text-label-lg">Enquire Now</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="absolute bottom-6 left-0 right-0 z-10"><div class="max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex items-center justify-between">
+          <div class="flex items-center gap-2" role="tablist" aria-label="Choose slide"><button type="button" class="hero-dot h-1.5 rounded-full transition-all duration-300 w-10 bg-accent-brass" data-go="0" aria-label="Show Victoria Town Square"></button><button type="button" class="hero-dot h-1.5 rounded-full transition-all duration-300 w-5 bg-dark-on-surface-muted/50 hover:bg-dark-on-surface-muted" data-go="1" aria-label="Show Victoria Natural Enclave"></button><button type="button" class="hero-dot h-1.5 rounded-full transition-all duration-300 w-5 bg-dark-on-surface-muted/50 hover:bg-dark-on-surface-muted" data-go="2" aria-label="Show Victoria Himam"></button><button type="button" class="hero-dot h-1.5 rounded-full transition-all duration-300 w-5 bg-dark-on-surface-muted/50 hover:bg-dark-on-surface-muted" data-go="3" aria-label="Show Victoria Sangeetham"></button></div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="hero-prev" aria-label="Previous project" class="w-10 h-10 inline-flex items-center justify-center rounded-full border border-dark-outline bg-dark-surface/60 hover:border-accent-brass transition-colors"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button>
+            <button type="button" id="hero-next" aria-label="Next project" class="w-10 h-10 inline-flex items-center justify-center rounded-full border border-dark-outline bg-dark-surface/60 hover:border-accent-brass transition-colors"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
+          </div></div></div>
+      </section>
 
-            <!-- Right Elevated Dark Glass Quick-Enquiry Card -->
-            <div id="quick-enquiry" role="dialog" aria-modal="true" aria-label="Request floor plans and pricing" class="hidden fixed inset-0 z-[70] bg-black/70 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+      <!-- Enquiry popup (opens from Enquire Now) -->
+      <div id="quick-enquiry" role="dialog" aria-modal="true" aria-label="Request floor plans and pricing" class="hidden fixed inset-0 z-[70] bg-black/70 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
               <div class="relative w-full max-w-md bg-dark-surface-glass border border-dark-outline rounded p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
                 <button type="button" id="enq-close" aria-label="Close enquiry form" class="absolute top-3 right-3 w-9 h-9 inline-flex items-center justify-center rounded-full text-dark-on-surface-muted hover:text-accent-brass hover:bg-dark-surface transition-colors"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
                 <div>
@@ -239,29 +296,25 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </div>
 
-          </div>
-        </div>
-      </section>
-
       <!-- Legacy Metrics Bar -->
       <section class="bg-dark-surface text-dark-on-surface border-t border-b border-dark-outline">
         <div class="max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-gutter-xl">
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
-            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg">
-              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface tabular-nums">26+ Years</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-muted">Architectural legacy in Kerala</span>
+            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg last:border-0">
+              <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface tabular-nums">14</span>
+              <span class="font-label text-label-md text-dark-on-surface-muted">Ongoing Projects</span>
             </div>
-            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg">
-              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface tabular-nums">14 Projects</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-muted">Delivered ahead of schedule</span>
+            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg last:border-0">
+              <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface tabular-nums">30</span>
+              <span class="font-label text-label-md text-dark-on-surface-muted">Projects Sold Out</span>
             </div>
-            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg">
-              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface tabular-nums">1,850+ Homes</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-muted">Trusted by NRI &amp; local families</span>
+            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg last:border-0">
+              <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface tabular-nums">42</span>
+              <span class="font-label text-label-md text-dark-on-surface-muted">Project Locations</span>
             </div>
-            <div class="flex flex-col gap-1">
-              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-accent-brass tabular-nums">100% K-RERA</span>
-              <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-muted">Registered &amp; Vaastu compliant</span>
+            <div class="flex flex-col gap-1 lg:border-r lg:border-dark-outline lg:pr-gutter-lg last:border-0">
+              <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-accent-brass tabular-nums">1000+</span>
+              <span class="font-label text-label-md text-dark-on-surface-muted">Satisfied Customers</span>
             </div>
           </div>
         </div>
@@ -446,7 +499,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="bg-dark-surface-glass border border-dark-outline rounded p-gutter-lg flex flex-col gap-gutter-sm h-full">
               <span class="material-symbols-outlined text-2xl text-accent-brass" aria-hidden="true">schedule</span>
               <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">On-Time Handover</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-muted">14 completed developments delivered with zero structural deviations across 26+ years.</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-muted">30 projects delivered and sold out, with 14 more ongoing across Kerala and Tamil Nadu.</p>
             </div>
             <div class="bg-dark-surface-glass border border-dark-outline rounded p-gutter-lg flex flex-col gap-gutter-sm h-full">
               <span class="material-symbols-outlined text-2xl text-accent-brass" aria-hidden="true">architecture</span>
@@ -727,6 +780,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
       if (location.hash === '#quick-enquiry') open();
       window.addEventListener('hashchange', function () { if (location.hash === '#quick-enquiry') open(); });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var INTERVAL = 4000; /* ms between slides */
+      var slides = [].slice.call(document.querySelectorAll('.hero-slide')), dots = [].slice.call(document.querySelectorAll('.hero-dot')), cur = 0, timer, hero = document.getElementById('hero');
+      function show(n) {
+        cur = (n + slides.length) % slides.length;
+        slides.forEach(function (s, i) {
+          var on = i === cur;
+          s.classList.toggle('opacity-100', on); s.classList.toggle('opacity-0', !on); s.classList.toggle('pointer-events-none', !on); s.setAttribute('aria-hidden', !on);
+          var im = s.querySelector('.hero-img'); im.style.transition = 'transform 6s ease-out'; im.style.transform = on ? 'scale(1.06)' : 'scale(1)';
+        });
+        dots.forEach(function (d, i) { d.classList.toggle('w-10', i === cur); d.classList.toggle('bg-accent-brass', i === cur); d.classList.toggle('w-5', i !== cur); d.classList.toggle('bg-dark-on-surface-muted/50', i !== cur); });
+      }
+      function start() { stop(); timer = setInterval(function () { show(cur + 1); }, INTERVAL); }
+      function stop() { clearInterval(timer); }
+      document.getElementById('hero-next').onclick = function () { show(cur + 1); start(); };
+      document.getElementById('hero-prev').onclick = function () { show(cur - 1); start(); };
+      dots.forEach(function (d) { d.onclick = function () { show(+d.getAttribute('data-go')); start(); }; });
+      hero.addEventListener('mouseenter', stop); hero.addEventListener('mouseleave', start);
+      document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+      show(0); start();
     })();
   </script>
 </body></html>

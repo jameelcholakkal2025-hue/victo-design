@@ -112,7 +112,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="../about.html" class="font-label text-label-lg text-dark-on-surface hover:text-accent-brass transition-colors duration-state-change">About</a>
           <a href="../blog.html" class="font-label text-label-lg text-accent-brass transition-colors duration-state-change">Blog</a>
           <a href="../faq.html" class="font-label text-label-lg text-dark-on-surface hover:text-accent-brass transition-colors duration-state-change">FAQ</a>
-          <a href="../index.html#quick-enquiry" class="font-label text-label-lg text-dark-on-surface hover:text-accent-brass transition-colors duration-state-change">Contact</a>
+          <div class="relative group">
+            <button type="button" class="inline-flex items-center gap-1 font-label text-label-lg text-dark-on-surface hover:text-accent-brass transition-colors">Tools<span class="material-symbols-outlined text-base" aria-hidden="true">expand_more</span></button>
+            <div class="hidden group-hover:flex group-focus-within:flex absolute left-0 top-full pt-3 z-50"><div class="flex flex-col min-w-[220px] bg-dark-surface border border-dark-outline rounded shadow-lg py-2">
+              <a href="../emi-calculator.html" class="px-gutter-lg py-2 font-label text-label-md text-dark-on-surface hover:text-accent-brass hover:bg-dark-surface-glass">EMI Calculator</a>
+              <a href="../loan-eligibility.html" class="px-gutter-lg py-2 font-label text-label-md text-dark-on-surface hover:text-accent-brass hover:bg-dark-surface-glass">Loan Eligibility</a>
+              <a href="../unit-converter.html" class="px-gutter-lg py-2 font-label text-label-md text-dark-on-surface hover:text-accent-brass hover:bg-dark-surface-glass">Unit Converter</a>
+              <a href="../banking-partners.html" class="px-gutter-lg py-2 font-label text-label-md text-dark-on-surface hover:text-accent-brass hover:bg-dark-surface-glass">Banking Partners</a>
+              <a href="../key-handover.html" class="px-gutter-lg py-2 font-label text-label-md text-dark-on-surface hover:text-accent-brass hover:bg-dark-surface-glass">Key Handovers</a>
+            </div></div>
+          <a href="../contact.html" class="font-label text-label-lg text-dark-on-surface hover:text-accent-brass transition-colors duration-state-change">Contact</a>
         </nav>
         <div class="flex items-center gap-gutter-sm">
           <a href="tel:+919159165893" class="hidden lg:inline-flex items-center gap-1.5 text-dark-on-surface-muted hover:text-accent-brass font-label text-label-md tabular-nums transition-colors">
@@ -218,6 +227,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="../about.html" class="font-label text-label-md text-dark-on-surface-muted hover:text-accent-brass">About Victoria Realtors</a>
             <a href="../blog.html" class="font-label text-label-md text-dark-on-surface-muted hover:text-accent-brass">Blog</a>
             <a href="../faq.html" class="font-label text-label-md text-dark-on-surface-muted hover:text-accent-brass">NRI FAQ</a>
+            <a href="../contact.html" class="font-label text-label-md text-dark-on-surface-muted hover:text-accent-brass">Contact</a>
+            <a href="../emi-calculator.html" class="font-label text-label-md text-dark-on-surface-muted hover:text-accent-brass">EMI Calculator</a>
+            <a href="../banking-partners.html" class="font-label text-label-md text-dark-on-surface-muted hover:text-accent-brass">Banking Partners</a>
             <p class="font-label text-label-md text-dark-on-surface-muted mt-gutter-sm">K-RERA registered projects. Specifications are subject to sanctioned plans.</p>
           </div>
         </div>

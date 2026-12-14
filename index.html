@@ -159,7 +159,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         .hero-dot.active .hero-fill { animation: heroFill var(--hero-ms, 2000ms) linear forwards; }
         .hero-dot.done .hero-fill { width: 100%; }
         .hero-img { transform: scale(1.0); }
-        .hero-slide.is-on .hero-img { transform: scale(1.08); transition: transform 7s ease-out; }
+        .hero-slide.is-on .hero-img { transform: scale(1.04); transform-origin: 50% 20%; transition: transform 5s ease-out; }
         .hero-slide .hero-copy > * { opacity: 0; transform: translateY(18px); }
         .hero-slide.is-on .hero-copy > * { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
         .hero-slide.is-on .hero-copy > *:nth-child(2) { transition-delay: .08s } .hero-slide.is-on .hero-copy > *:nth-child(3) { transition-delay: .16s }
@@ -169,7 +169,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="hero" class="relative bg-dark-surface text-dark-on-surface overflow-hidden" aria-roledescription="carousel" aria-label="Featured projects">
         <div class="grid min-h-[640px] md:min-h-[500px] md:h-[calc(100svh-3.5rem-2.25rem-8.5rem)]">
           <div class="hero-slide col-start-1 row-start-1 relative transition-opacity duration-[700ms] opacity-100" data-i="0" aria-hidden="false">
-            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-sreeragam.jpg" alt="Victoria Sreeragam" fetchpriority="high" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
+            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-sreeragam.jpg" style="object-position:50% 12%" alt="Victoria Sreeragam" fetchpriority="high" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
             <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent md:via-black/25"></div>
             <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/75 to-transparent"></div>
             <div class="relative h-full max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col justify-center pt-8 pb-20 md:pt-6 md:pb-16">
@@ -187,7 +187,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
           <div class="hero-slide col-start-1 row-start-1 relative transition-opacity duration-[700ms] opacity-0 pointer-events-none" data-i="1" aria-hidden="true">
-            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-town-square.jpg" alt="Victoria Town Square" loading="lazy" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
+            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-town-square.jpg" style="object-position:50% 22%" alt="Victoria Town Square" loading="lazy" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
             <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent md:via-black/25"></div>
             <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/75 to-transparent"></div>
             <div class="relative h-full max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col justify-center pt-8 pb-20 md:pt-6 md:pb-16">
@@ -205,7 +205,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
           <div class="hero-slide col-start-1 row-start-1 relative transition-opacity duration-[700ms] opacity-0 pointer-events-none" data-i="2" aria-hidden="true">
-            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-himam.jpg" alt="Victoria Himam" loading="lazy" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
+            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-himam.jpg" style="object-position:50% 18%" alt="Victoria Himam" loading="lazy" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
             <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent md:via-black/25"></div>
             <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/75 to-transparent"></div>
             <div class="relative h-full max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col justify-center pt-8 pb-20 md:pt-6 md:pb-16">
@@ -223,7 +223,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
           <div class="hero-slide col-start-1 row-start-1 relative transition-opacity duration-[700ms] opacity-0 pointer-events-none" data-i="3" aria-hidden="true">
-            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-natural-enclave.jpg" alt="Victoria Natural Enclave" loading="lazy" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
+            <div class="absolute inset-0 overflow-hidden"><img src="images/hero/victoria-natural-enclave.jpg" style="object-position:50% 30%" alt="Victoria Natural Enclave" loading="lazy" class="hero-img absolute inset-0 w-full h-full object-cover"></div>
             <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent md:via-black/25"></div>
             <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/75 to-transparent"></div>
             <div class="relative h-full max-w-[1320px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col justify-center pt-8 pb-20 md:pt-6 md:pb-16">
